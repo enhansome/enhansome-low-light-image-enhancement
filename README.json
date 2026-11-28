@@ -19,7 +19,7 @@
             "open_issues": 9,
             "owner": "cs-chan",
             "repo": "Exclusively-Dark-Image-Dataset",
-            "stars": 658,
+            "stars": 657,
             "topics": [
               "computer-vision",
               "dataset",
@@ -195,7 +195,7 @@
                 "open_issues": 23,
                 "owner": "weichen582",
                 "repo": "RetinexNet",
-                "stars": 804,
+                "stars": 803,
                 "topics": [
                   "computer-vision",
                   "image-enhancement",
@@ -1921,17 +1921,23 @@
                 "repo": "rt-xnet",
                 "stars": 22,
                 "topics": [
+                  "autonomous-driving",
                   "autonomous-systems",
                   "computational-imaging",
                   "computer-vision",
                   "cross-attention",
                   "icip2025",
                   "image-enhancement",
+                  "image-restoratio",
                   "image-restoration",
                   "low-light-image-enhancement",
                   "multimodal",
                   "multimodal-learning",
-                  "transformers"
+                  "thermal-camera",
+                  "thermal-imaging",
+                  "transformers",
+                  "vision-transformer",
+                  "vision-transformers"
                 ]
               },
               "first_seen": "2026-08-29T01:08:41.007Z"
@@ -2162,7 +2168,7 @@
                 "open_issues": 23,
                 "owner": "weichen582",
                 "repo": "RetinexNet",
-                "stars": 804,
+                "stars": 803,
                 "topics": [
                   "computer-vision",
                   "image-enhancement",
@@ -2364,17 +2370,23 @@
                 "repo": "rt-xnet",
                 "stars": 22,
                 "topics": [
+                  "autonomous-driving",
                   "autonomous-systems",
                   "computational-imaging",
                   "computer-vision",
                   "cross-attention",
                   "icip2025",
                   "image-enhancement",
+                  "image-restoratio",
                   "image-restoration",
                   "low-light-image-enhancement",
                   "multimodal",
                   "multimodal-learning",
-                  "transformers"
+                  "thermal-camera",
+                  "thermal-imaging",
+                  "transformers",
+                  "vision-transformer",
+                  "vision-transformers"
                 ]
               },
               "first_seen": "2026-08-29T01:08:41.007Z"
@@ -2879,10 +2891,10 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T16:02:30Z",
-            "open_issues": 2023,
+            "open_issues": 2024,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39566,
+            "stars": 39575,
             "topics": [
               "ai",
               "machine-learning",
@@ -2974,7 +2986,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:40:34.936Z",
+    "last_updated": "2026-11-28T22:56:08.235Z",
     "original_repository_info": {
       "archived": false,
       "description": "This is a resouce list for low light image enhancement",
