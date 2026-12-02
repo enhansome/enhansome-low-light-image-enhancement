@@ -51,7 +51,7 @@
             "open_issues": 8,
             "owner": "csjcai",
             "repo": "SICE",
-            "stars": 353,
+            "stars": 354,
             "topics": [
               "dataset",
               "image-enhancement",
@@ -247,7 +247,7 @@
                 "open_issues": 77,
                 "owner": "cchen156",
                 "repo": "Learning-to-See-in-the-Dark",
-                "stars": 5567,
+                "stars": 5568,
                 "topics": [
                   "python",
                   "rawpy",
@@ -272,7 +272,7 @@
                 "open_issues": 8,
                 "owner": "csjcai",
                 "repo": "SICE",
-                "stars": 353,
+                "stars": 354,
                 "topics": [
                   "dataset",
                   "image-enhancement",
@@ -346,7 +346,7 @@
                 "open_issues": 23,
                 "owner": "VITA-Group",
                 "repo": "EnlightenGAN",
-                "stars": 1097,
+                "stars": 1098,
                 "topics": [
                   "gan",
                   "generative-adversarial-networks",
@@ -437,7 +437,7 @@
                 "open_issues": 57,
                 "owner": "Li-Chongyi",
                 "repo": "Zero-DCE",
-                "stars": 1094,
+                "stars": 1096,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:08:41.007Z"
@@ -1277,7 +1277,7 @@
                 "open_issues": 7,
                 "owner": "zhenqifu",
                 "repo": "PairLIE",
-                "stars": 118,
+                "stars": 119,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:08:41.007Z"
@@ -1541,7 +1541,7 @@
                 "open_issues": 6,
                 "owner": "zheng980629",
                 "repo": "CUE",
-                "stars": 38,
+                "stars": 39,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:08:41.007Z"
@@ -1887,7 +1887,7 @@
                 "id": 754705312,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-03-09T13:47:42Z",
+                "last_commit": "2026-12-01T08:59:01Z",
                 "open_issues": 4,
                 "owner": "Fediory",
                 "repo": "HVI-CIDNet",
@@ -2626,7 +2626,7 @@
             "open_issues": 4,
             "owner": "cuiziteng",
             "repo": "ICCV_MAET",
-            "stars": 187,
+            "stars": 188,
             "topics": [
               "deep-learning",
               "iccv2021",
@@ -2890,11 +2890,11 @@
             "id": 151619717,
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T23:25:38Z",
+            "last_commit": "2026-12-02T11:08:00Z",
             "open_issues": 2026,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39614,
+            "stars": 39629,
             "topics": [
               "ai",
               "machine-learning",
@@ -2986,7 +2986,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:54:08.240Z",
+    "last_updated": "2026-12-02T14:37:42.379Z",
     "original_repository_info": {
       "archived": false,
       "description": "This is a resouce list for low light image enhancement",
